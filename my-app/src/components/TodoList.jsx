@@ -1,5 +1,5 @@
 import { useContext, useMemo } from "react";
-import { TodoContext } from "@context/TodoContext";
+import { TodoContext } from "../context/TodoContext";
 import TodoItem from "./TodoItem";
 
 export default function TodoList({ filter }) {
@@ -12,7 +12,7 @@ export default function TodoList({ filter }) {
   }, [todos, filter]);
 
   return (
-    <ul>
+    <ul className="todo-list">
       {filteredTodos.map(todo => <TodoItem key={todo.id} todo={todo} />)}
     </ul>
   );

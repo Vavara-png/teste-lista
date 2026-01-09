@@ -1,0 +1,141 @@
+/* src/App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  margin: 5px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+li span {
+  flex: 1;
+  text-align: left;
+}
+
+li button {
+  margin-left: 0.5rem;
+  background: #f44336;
+}
+
+li button:first-of-type {
+  background: #2196f3;
+}
+
+li button:hover {
+  opacity: 0.8;
+}
+
+/* Estilo do formulário */
+.todo-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Estilo da lista */
+.todo-list {
+  margin-top: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+/* Estilo de cada item */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #eee;
+}
+
+.todo-item span {
+  flex: 1;
+  text-align: left;
+  color: #333;
+}
+
+.todo-actions button {
+  margin-left: 0.5rem;
+  padding: 0.3rem 0.6rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.todo-actions button:first-of-type {
+  background: #2196f3;
+  color: white;
+}
+
+.todo-actions button:last-of-type {
+  background: #f44336;
+  color: white;
+}
+
+.todo-actions button:hover {
+  opacity: 0.8;
+}

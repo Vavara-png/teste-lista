@@ -1,16 +1,20 @@
 import { useContext } from "react";
-import { TodoContext } from "@context/TodoContext";
+import { TodoContext } from "../context/TodoContext";
 
 export default function TodoItem({ todo }) {
   const { toggleTodo, removeTodo } = useContext(TodoContext);
 
   return (
-    <li>
-      <span style={{ textDecoration: todo.done ? "line-through" : "none" }}>
+    <li className="todo-item">
+      <span 
+        style={{ textDecoration: todo.done ? "line-through" : "none" }}
+      >
         {todo.task}
       </span>
-      <button onClick={() => toggleTodo(todo.id)}>✔</button>
-      <button onClick={() => removeTodo(todo.id)}>❌</button>
+      <div className="todo-actions">
+        <button onClick={() => toggleTodo(todo.id)}>✔</button>
+        <button onClick={() => removeTodo(todo.id)}>❌</button>
+      </div>
     </li>
   );
 }

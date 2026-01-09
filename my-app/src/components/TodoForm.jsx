@@ -1,5 +1,5 @@
 import { useState, useContext } from "react";
-import { TodoContext } from "@context/TodoContext";
+import { TodoContext } from "../context/TodoContext";
 
 export default function TodoForm() {
   const [task, setTask] = useState("");
@@ -14,8 +14,12 @@ export default function TodoForm() {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
-      <input value={task} onChange={(e) => setTask(e.target.value)} placeholder="Nova tarefa..." />
+    <form onSubmit={handleSubmit} className="todo-form">
+      <input 
+        value={task} 
+        onChange={(e) => setTask(e.target.value)} 
+        placeholder="Nova tarefa..." 
+      />
       <button type="submit">Adicionar</button>
     </form>
   );
